@@ -1192,7 +1192,7 @@ export function Footer({ state, width }: { state: TuiState; width: number }) {
       : view === "plan"
         ? [["Enter", "install"], ["Esc", "browse"], ["c", "client"], ["G", "scope"], ["v/V", "version"], ["i", "install"], ["q", "quit"]]
         : [["Esc", "browse"], ["c", "client"], ["G", "scope"], ["v/V", "version"], ["i", "install"], ["q", "quit"]];
-  const copyright = "© 2026 Proofofwork Agency · https://github.com/proofofwork-agency/toolpin";
+  const copyright = "© 2026 Danillo Felixdaal · https://github.com/nillo/toolpin";
   const copyrightWidth = Math.min(copyright.length, Math.max(0, width - 8));
   const hintWidth = Math.max(10, width - copyrightWidth - 8);
   return (

@@ -23,7 +23,7 @@ enforce the same format.
 
 Use `toolpin` for explicit commands or the shorter `tpn` alias for daily work.
 
-Public documentation: <https://proofofwork-agency.github.io/toolpin/>
+Public documentation: <https://nillo.github.io/toolpin/>
 
 ToolPin is pre-1.0 beta software, Apache-2.0 licensed, and requires Node.js 24
 or newer.
@@ -174,7 +174,7 @@ the package-manager command.
 Use the source checkout when changing ToolPin itself:
 
 ```bash
-git clone https://github.com/proofofwork-agency/toolpin.git
+git clone https://github.com/nillo/toolpin.git
 cd toolpin
 npm ci
 npm test
@@ -218,7 +218,7 @@ anything you do interactively is reproducible in a script.
 
 Every command, grouped the way `toolpin --help` groups them. `tpn` works
 identically. See the
-[CLI reference](https://proofofwork-agency.github.io/toolpin/docs/reference/cli)
+[CLI reference](https://nillo.github.io/toolpin/docs/reference/cli)
 for full flags.
 
 #### Discovery and review
@@ -527,7 +527,7 @@ Pin the whole lock and verify its signature:
 ```
 
 See the
-[drift-in-CI guide](https://proofofwork-agency.github.io/toolpin/docs/how-to/catch-drift-in-ci)
+[drift-in-CI guide](https://nillo.github.io/toolpin/docs/how-to/catch-drift-in-ci)
 for the full matrix, digest pinning workflow, and signature setup.
 
 ### Machine-readable output
@@ -612,16 +612,16 @@ resolution, declared attestation metadata, generated capability manifests, and
 optional live `tools/list` hashes over names, descriptions, and input schemas
 (`toolSurfaceHash`). For MCPB artifacts, ToolPin can
 recompute MCPB SHA-256 only for allowlisted HTTPS artifact hosts. See the
-[threat model](https://proofofwork-agency.github.io/toolpin/docs/concepts/threat-model)
+[threat model](https://nillo.github.io/toolpin/docs/concepts/threat-model)
 for the exact scope and limits.
 
 ## What Exists Now
 
 - Official MCP Registry and Docker MCP Catalog ingestion.
 - ToolPin curated registry source of truth in GitHub:
-  <https://github.com/proofofwork-agency/toolpin/blob/main/registry/v0/servers>
+  <https://github.com/nillo/toolpin/blob/main/registry/v0/servers>
   with a GitHub Pages static mirror for docs/browsing:
-  <https://proofofwork-agency.github.io/toolpin/registry/v0/servers>
+  <https://nillo.github.io/toolpin/registry/v0/servers>
 - Custom registry configuration via `.toolpin/registries.json`.
 - Search ranking over name, title, description, package type, transport, and
   repository.
@@ -660,7 +660,7 @@ Longer-term direction:
 - Safer secret brokering without plaintext client config.
 - Task-first MCP discovery and stronger tool-description review signals.
 
-See [docs/ROADMAP.md](https://github.com/proofofwork-agency/toolpin/blob/main/docs/ROADMAP.md) for project direction.
+See [docs/ROADMAP.md](https://github.com/nillo/toolpin/blob/main/docs/ROADMAP.md) for project direction.
 
 ## Contributing
 
@@ -674,7 +674,7 @@ npm run registry:check
 ```
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and
-[CLA.md](https://github.com/proofofwork-agency/toolpin/blob/main/CLA.md)
+[CLA.md](https://github.com/nillo/toolpin/blob/main/CLA.md)
 before opening larger changes.
 
 ## License
@@ -683,15 +683,15 @@ ToolPin is distributed under the Apache License 2.0. See [LICENSE](LICENSE).
 
 ## Resources
 
-- [Hosted documentation](https://proofofwork-agency.github.io/toolpin/)
-- [CLI reference](https://proofofwork-agency.github.io/toolpin/docs/reference/cli)
+- [Hosted documentation](https://nillo.github.io/toolpin/)
+- [CLI reference](https://nillo.github.io/toolpin/docs/reference/cli)
 - [MCP Install Lockfile Specification v1.0 (draft)](docs/spec/mcp-lockfile-v1.md)
-- [Threat model](https://proofofwork-agency.github.io/toolpin/docs/concepts/threat-model)
-- [Client config matrix](https://github.com/proofofwork-agency/toolpin/blob/main/docs/client-configs.md)
+- [Threat model](https://nillo.github.io/toolpin/docs/concepts/threat-model)
+- [Client config matrix](https://github.com/nillo/toolpin/blob/main/docs/client-configs.md)
 - [Catch drift in CI](docs/how-to/catch-drift-in-ci.md)
-- [ToolPin vs. the MCP ecosystem](https://proofofwork-agency.github.io/toolpin/docs/concepts/comparison)
+- [ToolPin vs. the MCP ecosystem](https://nillo.github.io/toolpin/docs/concepts/comparison)
 - [Security policy](SECURITY.md)
-- [Disclaimer](https://github.com/proofofwork-agency/toolpin/blob/main/DISCLAIMER.md)
+- [Disclaimer](https://github.com/nillo/toolpin/blob/main/DISCLAIMER.md)
 
 ## Notice
 
@@ -700,5 +700,5 @@ ToolPin is distributed under the Apache License 2.0. See [LICENSE](LICENSE).
 > services. That code can access files, networks, and credentials through the
 > client that runs it. ToolPin's verdicts, evidence, and lockfile checks are
 > review aids, not a guarantee that any server is safe. See
-> [DISCLAIMER.md](https://github.com/proofofwork-agency/toolpin/blob/main/DISCLAIMER.md)
-> and the [threat model](https://proofofwork-agency.github.io/toolpin/docs/concepts/threat-model).
+> [DISCLAIMER.md](https://github.com/nillo/toolpin/blob/main/DISCLAIMER.md)
+> and the [threat model](https://nillo.github.io/toolpin/docs/concepts/threat-model).
