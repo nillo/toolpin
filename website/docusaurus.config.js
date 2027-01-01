@@ -1,7 +1,7 @@
 const config = {
   title: "ToolPin",
   tagline: "A lockfile and CI drift gate for MCP servers — pin the artifact, the tool surface, and the config.",
-  url: "https://proofofwork-agency.github.io",
+  url: "https://nillo.github.io",
   baseUrl: "/toolpin/",
   onBrokenLinks: "throw",
   markdown: {
@@ -9,7 +9,7 @@ const config = {
       onBrokenMarkdownLinks: "warn",
     },
   },
-  organizationName: "proofofwork-agency",
+  organizationName: "nillo",
   projectName: "toolpin",
   trailingSlash: false,
   i18n: {
@@ -38,7 +38,7 @@ const config = {
       items: [
         { type: "docSidebar", sidebarId: "docs", position: "left", label: "Docs" },
         { to: "/docs/tutorials/install-first-server", label: "Quickstart", position: "right" },
-        { href: "https://github.com/proofofwork-agency/toolpin", label: "GitHub", position: "right" },
+        { href: "https://github.com/nillo/toolpin", label: "GitHub", position: "right" },
       ],
     },
     footer: {
@@ -55,8 +55,8 @@ const config = {
         {
           title: "Project",
           items: [
-            { label: "GitHub", href: "https://github.com/proofofwork-agency/toolpin" },
-            { label: "Security", href: "https://github.com/proofofwork-agency/toolpin/security" },
+            { label: "GitHub", href: "https://github.com/nillo/toolpin" },
+            { label: "Security", href: "https://github.com/nillo/toolpin/security" },
           ],
         },
       ],
